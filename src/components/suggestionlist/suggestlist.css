@@ -1,0 +1,85 @@
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  list-style-type: none;
+}
+
+.suggestion-text {
+  color: #475569;
+  font-family: "Roboto";
+  font-size: 16px;
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .suggestion-text {
+    font-size: 20px;
+  }
+}
+
+.arrow-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.arrow {
+  height: 16px;
+  width: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .arrow {
+    height: 24px;
+    width: 24px;
+  }
+}
+.suggestion-item:hover .suggestion-text {
+  color: #1e293b;
+}
+.suggestion-item:hover .arrow {
+  fill: #1e293b;
+}
+.suggestion-item:hover {
+  background-color: #e2e8f0;
+  border-radius: 4px;
+  padding-top: 4px;
+  padding-left: 12px;
+  padding-bottom: 4px;
+  padding-right: 12px;
+}
+@media screen and (min-width: 768px) {
+  .suggestion-item:hover {
+    padding-top: 4px;
+    padding-left: 24px;
+    padding-bottom: 4px;
+    padding-right: 32px;
+  }
+}
+.suggestion-item:focus .suggestion-text {
+  color: #1e293b;
+}
+.suggestion-item:focus .arrow {
+  fill: #1e293b;
+}
+.suggestion-item:focus {
+  background-color: #e2e8f0;
+  border-radius: 4px;
+  padding-top: 4px;
+  padding-left: 12px;
+  padding-bottom: 4px;
+  padding-right: 12px;
+}
+@media screen and (min-width: 768px) {
+  .suggestion-item:focus {
+    padding-top: 4px;
+    padding-left: 24px;
+    padding-bottom: 4px;
+    padding-right: 32px;
+  }
+}
+.suggestion-item:active .suggestion-text {
+  color: #1e293b;
+}
