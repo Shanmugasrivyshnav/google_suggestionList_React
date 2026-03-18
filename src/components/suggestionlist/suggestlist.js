@@ -10,16 +10,16 @@ const SuggestionItem = (props) => {
 
   return (
     <li className="suggestion-item">
-      <p className="suggestion-text">{suggestion}</p>
+      <p className="suggestion-text">{suggestion + 2}</p>
       <button
         type="button"
         className="arrow-button"
         onClick={onClickSuggestion}
       >
-        <img
+        <img 
           src="https://assets.ccbp.in/frontend/react-js/diagonal-arrow-left-up.png"
           alt="arrow"
-          className="arrow"
+          className="arrow-img"
         />
       </button>
     </li>
